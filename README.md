@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://melvinchia.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-stack+developer+%26+UI%2FUX+designer;Building+Lifeforge+%F0%9F%9A%80;Clean+code+%26+modular+architecture;Self-hosted%2C+no-nonsense+software" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-stack+developer+%26+system+designer;Building+Lifeforge+%F0%9F%9A%80;Clean+code+%26+modular+architecture;Self-hosted%2C+no-nonsense+software" alt="Typing SVG" />
   </a>
 </p>
 
@@ -14,14 +14,14 @@
 
 ---
 
-I'm a full-stack developer and UI/UX designer from Malaysia. I like building tools that fix annoyances in my own life — self-hosted, offline-first, and with as little bloat as possible. Most of them end up open source.
+I'm a full-stack developer and system designer from Malaysia. I like building tools that fix annoyances in my own life — self-hosted, offline-first, and with as little bloat as possible. Most of them end up open source.
 
 I care a lot about clean code, and I'm a little obsessed with modular architecture: small pieces with clear boundaries, doing one job well, and fitting together without turning into a mess.
 
 - 🔭 Currently building **[Lifeforge](https://github.com/LifeForge-app/lifeforge)** — a modular, self-hosted system for organising every part of your life. It's heading toward its first stable release.
 - 🎓 Studying software engineering at Taylor's University.
 - 🧪 Often somewhere in the weeds: reverse-engineering BLE printers, generating planetary globes from elevation data, or turning handwritten journals into searchable archives.
-- 💬 Happy to talk about web development, databases, APIs, UI/UX, or anything that needs designing and shipping.
+- 💬 Happy to talk about web development, databases, APIs, system design, or anything that needs designing and shipping.
 - ⚡ Fun fact: I spent high school in the business stream before deciding I'd rather build the software.
 
 ## 🛠 Tech I work with
