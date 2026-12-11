@@ -50,15 +50,9 @@
 
 <br/>
 
-<h1 align="center">My Code Time Statistics ☕️</h1>
-
-![Codetime Readme](https://d09kkw9e24ge.melvinchia.dev/code-time/readme?fesgrdthfg)
-
-<br/>
-
 <h1 align="center">My Github Statistics 📈</h1>
 
-[![My Github Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=melvinchia3636&bg_color=22272e00&hide_border=true&color=fbbf24&area_color=A1A1AA&title_color=fbbf24&line=fbbf24&point=A16207)](https://github.com/melvinchia3636)
+[![melvinchia3636's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=melvinchia3636&theme=github-dark&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <br/>
 
