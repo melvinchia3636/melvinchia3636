@@ -16,6 +16,8 @@
 
 I'm a full-stack developer and UI/UX designer from Malaysia. I like building tools that fix annoyances in my own life — self-hosted, offline-first, and with as little bloat as possible. Most of them end up open source.
 
+I care a lot about clean code, and I'm a little obsessed with modular architecture: small pieces with clear boundaries, doing one job well, and fitting together without turning into a mess.
+
 - 🔭 Currently building **[Lifeforge](https://github.com/LifeForge-app/lifeforge)** — a modular, self-hosted system for organising every part of your life. It's heading toward its first stable release.
 - 🎓 Studying software engineering at Taylor's University.
 - 🧪 Often somewhere in the weeds: reverse-engineering BLE printers, generating planetary globes from elevation data, or turning handwritten journals into searchable archives.
