@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://melvinchia.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-stack+developer+%26+UI%2FUX+designer;Building+Lifeforge+%F0%9F%9A%80;Self-hosted%2C+offline-first%2C+no-nonsense+software;Always+shipping+something+new" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-stack+developer+%26+UI%2FUX+designer;Building+Lifeforge+%F0%9F%9A%80;Clean+code+%26+modular+architecture;Self-hosted%2C+no-nonsense+software" alt="Typing SVG" />
   </a>
 </p>
 
